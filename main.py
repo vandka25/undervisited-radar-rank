@@ -1,3 +1,6 @@
+# Undervisited Radar: ranks Roblox games by 30-day breakout potential.
+# Level = median of the last 3 days of visits; growth = Theil-Sen slope of log daily visits.
+# Emits an empty list when the platform-wide drift gate says nothing is breaking out.
 """Undervisited Radar: rank the next Roblox breakout.
 
 Reads one snapshot of small Roblox games and ranks the eligible ones
